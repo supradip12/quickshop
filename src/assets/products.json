@@ -1,0 +1,222 @@
+[
+  {
+    "id": "d1", "source": "DummyJSON",
+    "title": "Essence Mascara Lash Princess",
+    "category": "beauty", "price": 9.99, "discountPercentage": 10.48,
+    "rating": 2.56, "stock": 99, "brand": "Essence",
+    "description": "Popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "1 week warranty", "shippingInformation": "Ships in 3-5 business days",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+    "reviews": [{"rating": 3,"comment": "Would not recommend!","reviewerName": "Eleanor Collins"},{"rating": 4,"comment": "Very satisfied!","reviewerName": "Lucas Gordon"},{"rating": 5,"comment": "Highly impressed!","reviewerName": "Eleanor Collins"}]
+  },
+  {
+    "id": "d2", "source": "DummyJSON",
+    "title": "Eyeshadow Palette with Mirror",
+    "category": "beauty", "price": 19.99, "discountPercentage": 18.19,
+    "rating": 2.86, "stock": 34, "brand": "Glamour Beauty",
+    "description": "Versatile range of eyeshadow shades for creating stunning eye looks. Built-in mirror makes it convenient for on-the-go makeup application.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "1 year warranty", "shippingInformation": "Ships in 2 weeks",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+    "reviews": [{"rating": 5,"comment": "Great product!","reviewerName": "Savannah Gomez"},{"rating": 1,"comment": "Poor quality!","reviewerName": "Nicholas Bailey"}]
+  },
+  {
+    "id": "d3", "source": "DummyJSON",
+    "title": "Powder Canister",
+    "category": "beauty", "price": 14.99, "discountPercentage": 9.84,
+    "rating": 4.64, "stock": 89, "brand": "Velvet Touch",
+    "description": "Finely milled setting powder designed to set makeup and control shine. Lightweight translucent formula provides a smooth matte finish.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "3 months warranty", "shippingInformation": "Ships in 1-2 business days",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+    "reviews": [{"rating": 4,"comment": "Would buy again!","reviewerName": "Alexander Jones"},{"rating": 5,"comment": "Highly impressed!","reviewerName": "Elijah Cruz"}]
+  },
+  {
+    "id": "d4", "source": "DummyJSON",
+    "title": "Red Lipstick",
+    "category": "beauty", "price": 12.99, "discountPercentage": 12.16,
+    "rating": 4.36, "stock": 91, "brand": "Chic Cosmetics",
+    "description": "Classic and bold choice for adding a pop of color to your lips. Creamy and pigmented formula provides a vibrant and long-lasting finish.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "3 year warranty", "shippingInformation": "Ships in 1 week",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
+    "reviews": [{"rating": 4,"comment": "Great product!","reviewerName": "Liam Garcia"},{"rating": 5,"comment": "Would buy again!","reviewerName": "Clara Berry"}]
+  },
+  {
+    "id": "d5", "source": "DummyJSON",
+    "title": "Red Nail Polish",
+    "category": "beauty", "price": 8.99, "discountPercentage": 11.44,
+    "rating": 4.32, "stock": 79, "brand": "Nail Couture",
+    "description": "Rich and glossy red hue for vibrant and polished nails. Quick-drying formula provides a salon-quality finish at home.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "1 month warranty", "shippingInformation": "Ships overnight",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp",
+    "reviews": [{"rating": 2,"comment": "Poor quality!","reviewerName": "Benjamin Wilson"},{"rating": 5,"comment": "Great product!","reviewerName": "Liam Smith"}]
+  },
+  {
+    "id": "d6", "source": "DummyJSON",
+    "title": "Calvin Klein CK One",
+    "category": "fragrances", "price": 49.99, "discountPercentage": 1.89,
+    "rating": 4.37, "stock": 29, "brand": "Calvin Klein",
+    "description": "Classic unisex fragrance, known for its fresh and clean scent. A versatile fragrance suitable for everyday wear.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "1 week warranty", "shippingInformation": "Ships overnight",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp",
+    "reviews": [{"rating": 2,"comment": "Very disappointed!","reviewerName": "Layla Young"},{"rating": 4,"comment": "Fast shipping!","reviewerName": "Daniel Cook"}]
+  },
+  {
+    "id": "d7", "source": "DummyJSON",
+    "title": "Chanel Coco Noir Eau De",
+    "category": "fragrances", "price": 129.99, "discountPercentage": 16.51,
+    "rating": 4.26, "stock": 58, "brand": "Chanel",
+    "description": "Elegant and mysterious fragrance featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "3 year warranty", "shippingInformation": "Ships overnight",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp",
+    "reviews": [{"rating": 5,"comment": "Very happy with my purchase!","reviewerName": "Xavier Wright"}]
+  },
+  {
+    "id": "d8", "source": "DummyJSON",
+    "title": "Dior J'adore",
+    "category": "fragrances", "price": 89.99, "discountPercentage": 14.72,
+    "rating": 3.80, "stock": 98, "brand": "Dior",
+    "description": "Luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. Embodies femininity and sophistication.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "1 week warranty", "shippingInformation": "Ships in 2 weeks",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
+    "reviews": [{"rating": 5,"comment": "Great value for money!","reviewerName": "Nicholas Bailey"}]
+  },
+  {
+    "id": "d9", "source": "DummyJSON",
+    "title": "Dolce Shine Eau de",
+    "category": "fragrances", "price": 69.99, "discountPercentage": 0.62,
+    "rating": 3.96, "stock": 4, "brand": "Dolce & Gabbana",
+    "description": "Vibrant and fruity fragrance featuring notes of mango, jasmine, and blonde woods. A joyful and youthful scent.",
+    "availabilityStatus": "Low Stock", "warrantyInformation": "3 year warranty", "shippingInformation": "Ships in 1 month",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp",
+    "reviews": [{"rating": 4,"comment": "Would buy again!","reviewerName": "Mateo Bennett"}]
+  },
+  {
+    "id": "d10", "source": "DummyJSON",
+    "title": "Annibale Colombo Bed",
+    "category": "furniture", "price": 1899.99, "discountPercentage": 8.57,
+    "rating": 4.77, "stock": 88, "brand": "Annibale Colombo",
+    "description": "Luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "1 year warranty", "shippingInformation": "Ships in 1 month",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
+    "reviews": [{"rating": 4,"comment": "Highly impressed!","reviewerName": "Vivian Carter"}]
+  },
+  {
+    "id": "d11", "source": "DummyJSON",
+    "title": "Annibale Colombo Sofa",
+    "category": "furniture", "price": 2499.99, "discountPercentage": 14.4,
+    "rating": 3.92, "stock": 60, "brand": "Annibale Colombo",
+    "description": "Sophisticated and comfortable seating featuring exquisite design and premium upholstery for your living room.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "Lifetime warranty", "shippingInformation": "Ships in 1 week",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
+    "reviews": [{"rating": 5,"comment": "Fast shipping!","reviewerName": "Lillian Bishop"}]
+  },
+  {
+    "id": "d12", "source": "DummyJSON",
+    "title": "Knoll Saarinen Conference Chair",
+    "category": "furniture", "price": 499.99, "discountPercentage": 2.01,
+    "rating": 4.88, "stock": 26, "brand": "Knoll",
+    "description": "Modern and ergonomic conference chair, perfect for your office with its timeless design by Eero Saarinen.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "2 year warranty", "shippingInformation": "Ships overnight",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+    "reviews": [{"rating": 5,"comment": "Would buy again!","reviewerName": "Elena Long"}]
+  },
+  {
+    "id": "f1", "source": "FakeStore",
+    "title": "Fjallraven Foldsack Backpack",
+    "category": "bags", "price": 109.95, "discountPercentage": 0,
+    "rating": 3.9, "stock": 120, "brand": "Fjallraven",
+    "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "1 year warranty", "shippingInformation": "Ships in 3-5 business days",
+    "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+    "reviews": []
+  },
+  {
+    "id": "f2", "source": "FakeStore",
+    "title": "Mens Casual Premium Slim Fit T-Shirts",
+    "category": "clothing", "price": 22.30, "discountPercentage": 0,
+    "rating": 4.1, "stock": 259, "brand": "FakeStore Brand",
+    "description": "Slim-fitting style, contrast raglan long sleeve. Light weight and soft fabric for breathable and comfortable wearing.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "30 days", "shippingInformation": "Ships in 1-2 days",
+    "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png",
+    "reviews": []
+  },
+  {
+    "id": "f3", "source": "FakeStore",
+    "title": "Mens Cotton Jacket",
+    "category": "clothing", "price": 55.99, "discountPercentage": 5,
+    "rating": 4.7, "stock": 500, "brand": "OutdoorWear",
+    "description": "Great outerwear jackets for Spring/Autumn/Winter, suitable for working, hiking, camping, mountain climbing, and traveling.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "6 months", "shippingInformation": "Ships in 2-3 days",
+    "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
+    "reviews": []
+  },
+  {
+    "id": "f4", "source": "FakeStore",
+    "title": "John Hardy Dragon Station Bracelet",
+    "category": "jewelry", "price": 695, "discountPercentage": 10,
+    "rating": 4.6, "stock": 400, "brand": "John Hardy",
+    "description": "From the Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "5 year warranty", "shippingInformation": "Ships overnight",
+    "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
+    "reviews": []
+  },
+  {
+    "id": "f5", "source": "FakeStore",
+    "title": "Solid Gold Petite Micropave Ring",
+    "category": "jewelry", "price": 168, "discountPercentage": 8,
+    "rating": 3.9, "stock": 70, "brand": "Hafeez Center",
+    "description": "Satisfaction Guaranteed. Return or exchange any order within 30 days. Designed and sold by Hafeez Center in the USA.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "30 days return", "shippingInformation": "Ships in 2-3 days",
+    "image": "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png",
+    "reviews": []
+  },
+  {
+    "id": "f6", "source": "FakeStore",
+    "title": "WD 2TB Portable External Hard Drive",
+    "category": "electronics", "price": 64, "discountPercentage": 0,
+    "rating": 3.3, "stock": 203, "brand": "WD",
+    "description": "USB 3.0 Compatibility. Fast data transfers. Improve PC Performance. High Capacity formatted NTFS for Windows.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "3 year warranty", "shippingInformation": "Ships in 1-2 days",
+    "image": "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png",
+    "reviews": []
+  },
+  {
+    "id": "f7", "source": "FakeStore",
+    "title": "Silicon Power 256GB SSD SATA III",
+    "category": "electronics", "price": 109, "discountPercentage": 15,
+    "rating": 4.8, "stock": 319, "brand": "Silicon Power",
+    "description": "3D NAND flash delivers high transfer speeds. Advanced SLC Cache Technology allows performance boost and longer lifespan.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "5 year warranty", "shippingInformation": "Ships in 1-2 days",
+    "image": "https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png",
+    "reviews": []
+  },
+  {
+    "id": "f8", "source": "FakeStore",
+    "title": "BIYLACLESEN Women Snowboard Jacket",
+    "category": "clothing", "price": 56.99, "discountPercentage": 20,
+    "rating": 2.6, "stock": 235, "brand": "BIYLACLESEN",
+    "description": "100% Polyester with Detachable Liner Fabric and Warm Fleece. Stand Collar Liner jacket for cold weather. Zippered Pockets.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "30 days return", "shippingInformation": "Ships in 3-5 days",
+    "image": "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
+    "reviews": []
+  },
+  {
+    "id": "f9", "source": "FakeStore",
+    "title": "MBJ Women's Solid Short Sleeve Shirt",
+    "category": "clothing", "price": 9.85, "discountPercentage": 0,
+    "rating": 4.7, "stock": 130, "brand": "MBJ",
+    "description": "95% RAYON 5% SPANDEX. Lightweight fabric with great stretch for comfort. Ribbed on sleeves and neckline.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "No warranty", "shippingInformation": "Ships overnight",
+    "image": "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png",
+    "reviews": []
+  },
+  {
+    "id": "f10", "source": "FakeStore",
+    "title": "Opna Women's Moisture-Wicking Shirt",
+    "category": "clothing", "price": 7.95, "discountPercentage": 0,
+    "rating": 4.5, "stock": 146, "brand": "Opna",
+    "description": "100% Polyester. Machine wash. Lightweight, roomy and highly breathable with moisture wicking fabric. Soft V-neck collar.",
+    "availabilityStatus": "In Stock", "warrantyInformation": "No warranty", "shippingInformation": "Ships in 1-2 days",
+    "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+    "reviews": []
+  }
+]
